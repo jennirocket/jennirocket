@@ -1,16 +1,24 @@
-## Hi there 👋
+## Hey there 👋
 
-<!--
-**jennirocket/jennirocket** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Jenni — a software developer who enjoys turning ideas into clean, functional code. I like building things that actually *work* and make life a bit easier (or at least more interesting).
 
-Here are some ideas to get you started:
+### 💻 What I do
+- Develop modern applications with a focus on clarity and maintainability  
+- Experiment with new tools, frameworks, and workflows  
+- Break things, fix them, and occasionally pretend it was intentional  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌱 Currently into
+- Writing better, more readable code  
+- Exploring new tech stacks and patterns  
+- Leveling up problem-solving skills  
+
+### ⚡ Fun facts
+- I care way too much about clean code formatting  
+- Debugging is either extremely satisfying or pure chaos — no in-between  
+- I believe good naming is half the problem solved  
+
+---
+
+If you're building something cool or just want to talk tech, feel free to connect 🙂
+
+![](https://komarev.com/ghpvc/?username=your-github-username&color=green)
