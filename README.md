@@ -21,4 +21,4 @@ I'm Jenni — a software developer who enjoys turning ideas into clean, function
 
 If you're building something cool or just want to talk tech, feel free to connect 🙂
 
-![](https://komarev.com/ghpvc/?username=your-github-username&color=green)
+![](https://komarev.com/ghpvc/?username=jennirocket&color=green)
